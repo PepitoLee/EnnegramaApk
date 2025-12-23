@@ -1,0 +1,7 @@
+{
+  "name": "Enneapath: Essence Mirror",
+  "description": "A transpersonal psychology tool mapping the journey from Ego personality to true Essence using the Enneagram.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
